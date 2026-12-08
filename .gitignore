@@ -1,0 +1,11 @@
+*.exe
+*.msi
+/bin/
+/obj/
+/dist/
+*.zip
+*.rdp
+perfis.xml
+perfis.xml.bak
+perfis.lock
+Sessoes/
